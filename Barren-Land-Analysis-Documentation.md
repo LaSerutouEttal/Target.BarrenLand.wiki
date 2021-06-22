@@ -1,6 +1,6 @@
 ## Table of Contents
 
-##Solving the Problem
+## Solving the Problem
 
 ### Calculating Barren Land
 
