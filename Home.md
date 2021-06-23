@@ -18,7 +18,7 @@ Before I explain the program, I want to add a disclaimer that the program in its
 
 ### Calculating and "touching" barren land
 
-Our barren land is provided via input in the form of an array containing [{ "x y a b" } ... ] where x and y represent the coordinates of the bottom left corner. The upper right corner is determined by coordinates a and b. The array can contain any number of these four-coordinate sets.
+Our barren land is provided via input in the form of an array containing `[{ "x y a b" } ... ]` where `x` and `y` represent the coordinates of the bottom left corner. The upper right corner is determined by coordinates a and b. The array can contain any number of these four-coordinate sets.
 
 After formatting the input data, one way to account for both barren land as well as fertile land is to use a coordinate system that is represented by objects with three properties each:
 
