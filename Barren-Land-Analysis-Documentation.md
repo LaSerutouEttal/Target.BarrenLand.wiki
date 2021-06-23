@@ -51,16 +51,21 @@ The following are my test cases for the program and descriptions of what they re
 
 ### Test Case 1
 
+The first test case given by the problem description. It consists of a patch of barren land that subdivides the space into two patches of fertile land with a horizontal patch of barren land.
+
+![](https://github.com/LaSerutouEttal/Target.BarrenLand/blob/main/testCases/testcase1.png)
 
 ### Test Case 2
 
-### Test Case 1
+![](https://github.com/LaSerutouEttal/Target.BarrenLand/blob/main/testCases/testcase2.png)
 
-### Test Case 1
+### Test Case 3
 
-### Test Case 1
+### Test Case 4
 
-### Test Case 1
+### Test Case 5
+
+### Test Case 6
 
 ## Choosing the Language
 
