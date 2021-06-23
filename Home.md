@@ -32,7 +32,7 @@ var coordinate = {
 
 The presence of the `x` and `y` properties are mostly self-explanatory, but the `touched` property may not be so. It denotes a coordinate that has been examined in either of the two main stages of the program: calculating the total barren land or calculating the patches of fertile land. When a coordinate is "touched", we know not to count it when calculating fertile land.
 
-The first stage of the program is dedicated to "touching" all barren land, so that we know not to count it as fertile. We loop through all coordinates and check against given barren boundaries, so by the end of this step all positions are accounted for and marked as touched or untouched. If a point 
+The first stage of the program is dedicated to "touching" all barren land, so that we know not to count it as fertile. We loop through all coordinates and check against given barren boundaries, so by the end of this step all positions are accounted for and marked as touched or untouched.
 
 ### Calculating and sorting fertile land
 
@@ -49,13 +49,15 @@ points.sort(function(a, b){return b-a});
 
 The following are my test cases for the program and descriptions of what they represent.
 
-| Name          | Sample Input  | Sample Output |
-| ------------- | ------------- | ------------- |
-| Test Case 1   | {“0 292 399 307”}                                                        | "116800 116800"             |
-| Test Case 2   | {“48 192 351 207”, “48 392 351 407”, “120 52 135 547”, “260 52 275 547”} | "22816 192608"              |
-| Test Case 3   | {"0 0 399 599"}                                                          | "There is no fertile land." |
-| Test Case 4   | {"0 0 0 0"}                                                              | "240000"                    |
-| Test Case 5   | {"50 50 100 550" "100 50 300 100" "300 50 350 550" "100 500 300 550"}    | "110000 90000"              |
+| Name          | Sample Input                                                             | Sample Output                      |
+| ------------- | -------------                                                            | -------------                      |
+| Test Case 1   | {“0 292 399 307”}                                                        | "116800 116800"                    |
+| Test Case 2   | {“48 192 351 207”, “48 392 351 407”, “120 52 135 547”, “260 52 275 547”} | "22816 192608"                     |
+| Test Case 3   | {"0 0 399 599"}                                                          | "There is no fertile land."        |
+| Test Case 4   | {"0 0 0 0"}                                                              | "240000"                           |
+| Test Case 5   | {"50 50 100 550" "100 50 300 100" "300 50 350 550" "100 500 300 550"}    | "110000 90000"                     |
+| Test Case 6   | {"50 50 100 700"}                                                        | "Input coordinates out of bounds." |
+| Test Case 6   | {"50 -1 100 500"}                                                        | "Input coordinates out of bounds." |
 
 ### Test Case 1
 
