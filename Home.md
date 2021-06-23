@@ -57,7 +57,7 @@ The following are my test cases for the program and descriptions of what they re
 | Test Case 4   | {"0 0 0 0"}                                                              | "240000"                           |
 | Test Case 5   | {"50 50 100 550" "100 50 300 100" "300 50 350 550" "100 500 300 550"}    | "110000 90000"                     |
 | Test Case 6   | {"50 50 100 700"}                                                        | "Input coordinates out of bounds." |
-| Test Case 6   | {"50 -1 100 500"}                                                        | "Input coordinates out of bounds." |
+| Test Case 7   | {"50 -1 100 500"}                                                        | "Input coordinates out of bounds." |
 
 ### Test Case 1
 
@@ -80,6 +80,14 @@ A test case that consists of barren land of dimensions "0, 0". Since there is no
 ### Test Case 5
 
 A test case that creates an enclosed rectangle of fertile land that is surrounded by barren land, and the barren land is surrounded by fertile land, thus resulting in two discrete areas of fertile land.
+
+### Test Case 6
+
+A test case that has the second y coordinate greater than the size of the farm area. Since it is out of bounds, a message stating so is printed.
+
+### Test Case 7
+
+A test case that has the first y coordinate lesser than zero. Since it is out of bounds, a message stating so is printed.
 
 ## Choosing the Language
 
