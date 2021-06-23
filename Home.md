@@ -12,7 +12,7 @@
 
 ## State of the Program
 
-Before I explain the program, I want to add a disclaimer that the program in its current state does not 
+Before I explain the program, I want to add a disclaimer that the program in its current state does not function to return the desired result (printing the result set). This was due to various personal circumstances that encroached on my free time including my responsibilities at my current job. However, the non-functioning aspect of this program is not reflective of unsound logic behind the program itself, but rather reflective of spending more time making sure the logic was correct and less time writing the actual code. 
 
 ## Solving the Problem
 
