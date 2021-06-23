@@ -2,6 +2,7 @@
 
 ### Definitions
 **point**: A set of coordinates.
+
 **result set**: The final printed or returned array of sorted patches of fertile land.
 
 ## Solving the Problem
