@@ -5,6 +5,10 @@
 
 **result set**: The final printed or returned array of sorted patches of fertile land.
 
+## State of the Program
+
+Before I explain the program, I want to add a disclaimer that the program in its current state does not 
+
 ## Solving the Problem
 
 ### Calculating and "touching" barren land
@@ -40,14 +44,13 @@ points.sort(function(a, b){return b-a});
 
 The following are my test cases for the program and descriptions of what they represent.
 
-
-
 | Name          | Sample Input  | Sample Output |
 | ------------- | ------------- | ------------- |
 | Test Case 1   | {“0 292 399 307”}                                                        | "116800 116800"             |
 | Test Case 2   | {“48 192 351 207”, “48 392 351 407”, “120 52 135 547”, “260 52 275 547”} | "22816 192608"              |
 | Test Case 3   | {"0 0 399 599"}                                                          | "There is no fertile land." |
 | Test Case 4   | {"0 0 0 0"}                                                              | "240000"                    |
+| Test Case 5   | {"50 50 100 550" "100 50 300 100" "300 50 350 550" "100 500 300 550"}    | "110000 90000"              |
 
 ### Test Case 1
 
@@ -61,14 +64,25 @@ The first test case given by the problem description. It consists of a patch of 
 
 ### Test Case 3
 
+A test case that consists of barren land that fills the entire space of the farm. Since there is no fertile land to return, a message is returned saying there is no fertile land.
+
 ### Test Case 4
+
+A test case that consists of barren land of dimensions "0, 0". Since there is no barren land, the full area of the farm is returned.
 
 ### Test Case 5
 
-### Test Case 6
+A test case that creates an enclosed rectangle of fertile land that is surrounded by barren land, and the barren land is surrounded by fertile land, thus resulting in two discrete areas of fertile land.
 
 ## Choosing the Language
 
+Since this was a technical assessment, I wanted to choose a language that fit the following criteria:
+
+* I have a reasonable knowledge of the language
+* It would be easy to quickly create a prototype of a solution and build upon it
+* The possibility of extending it in multiple aspects existed ("extending" referring to both building more helpful visuals with the language and also porting it to a more robust framework with minimal code change)
+
+For the experimentation with the program logic and view, I used [jsfiddle.net](https://jsfiddle.net/us10rtoc/23/). Its relative speed in updating the page rendered was a factor. In addition, the clarity of design in the jsfiddle site with an HTML window, js window, "browser" window, and console all visible on one page helped and contributed to the portability of the program in case I needed to work on it somewhere else without even going as far as pushing to a code repository.
 
 ## Original Problem Description
 
