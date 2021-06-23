@@ -23,14 +23,14 @@ Our barren land is provided via input in the form of an array containing [{ "x y
 One way to account for both barren land as well as fertile land is to use a coordinate system that is represented by objects with three properties each:
 
 `
-const coordinate = {
-  xCoordinate: 0,
-  yCoordinate: 0,
+var coordinate = {
+  x: 0,
+  y: 0,
   touched: false
 };
 `
 
-The presence of the `xCoordinate` and `yCoordinate` properties are mostly self-explanatory, but the `touched` property may not be so. It denotes a coordinate that has been examined in either of the two main stages of the program: calculating the total barren land or calculating the patches of fertile land. When a coordinate is "touched", we know not to count it when calculating fertile land.
+The presence of the `x` and `y` properties are mostly self-explanatory, but the `touched` property may not be so. It denotes a coordinate that has been examined in either of the two main stages of the program: calculating the total barren land or calculating the patches of fertile land. When a coordinate is "touched", we know not to count it when calculating fertile land.
 
 The first stage of the program is dedicated to "touching" all barren land, so that we know not to count it as fertile. We loop through all coordinates and check against given barren boundaries, so by the end of this step all positions are accounted for and marked as touched or untouched. If a point 
 
