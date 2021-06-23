@@ -1,9 +1,9 @@
 ## Table of Contents
-* [State of the Program](https://github.com/LaSerutouEttal/Target.BarrenLand/wiki/#state-of-the-program)
-* [Solving the Problem](https://github.com/LaSerutouEttal/Target.BarrenLand/wiki/#solving-the-problem)
-* [Testing the Program](https://github.com/LaSerutouEttal/Target.BarrenLand/wiki/#testing-the-program)
-* [Choosing the Language](https://github.com/LaSerutouEttal/Target.BarrenLand/wiki/#choosing-the-language)
-* [Original Problem Description](https://github.com/LaSerutouEttal/Target.BarrenLand/wiki/#original-problem-description)
+* [State of the Program](https://github.com/LaSerutouEttal/Target.BarrenLand/wiki#state-of-the-program)
+* [Solving the Problem](https://github.com/LaSerutouEttal/Target.BarrenLand/wiki#solving-the-problem)
+* [Testing the Program](https://github.com/LaSerutouEttal/Target.BarrenLand/wiki#testing-the-program)
+* [Choosing the Language](https://github.com/LaSerutouEttal/Target.BarrenLand/wiki#choosing-the-language)
+* [Original Problem Description](https://github.com/LaSerutouEttal/Target.BarrenLand/wiki#original-problem-description)
 
 ### Definitions
 **point**: A set of coordinates.
